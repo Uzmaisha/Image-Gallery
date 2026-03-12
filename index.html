@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bubu Dudu Memories🎀💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <h1 class="gallery-title">Bubu Dudu Memories🎀💖</h1>
+
+  <div class="gallery" id="main-gallery">
+    <!-- 11 image placeholders -->
+    <img src="1.jpg" alt="1">
+    <img src="2.jpg" alt="2">
+     <img src="13.jpg" alt="13">
+    <img src="24.jpg" alt="24">
+     <img src="5.jpg" alt="5">
+    <img src="6.jpg" alt="6">
+     <img src="7.jpg" alt="7">
+    <img src="8.jpg" alt="8">
+     <img src="9.jpg" alt="9">
+    <img src="10.jpg" alt="10">
+     <img src="11.jpg" alt="11">
+    
+
+    <!-- 12th image: + button -->
+    <div class="plus-box" onclick="showAlbums()">+</div>
+  </div>
+
+  <!-- Albums section (hidden by default) -->
+  <div class="albums-section" id="albums" style="display:none;">
+    
+        
+
+    
+
+    <div class="album-container">
+        
+      <div class="album">
+        <h3>Album 1</h3>
+        <div class="album-photos">
+      
+            <img src="21.jpg" alt="1">
+    <img src="22.jpg" alt="">
+     <img src="23.jpg" alt="">
+    <img src="25.jpg" alt="">
+     <img src="26.jpg" alt="">
+    
+    
+        </div>
+      </div>
+
+      <div class="album">
+        <h3>Album 2</h3>
+        <div class="album-photos">
+
+         <img src="27.jpg" alt="1">
+    <img src="20.jpg" alt="">
+     <img src="29.jpg" alt="">
+    <img src="30.jpg" alt="">
+     <img src="31.jpg" alt="">
+    
+        </div>
+      </div>
+
+      <div class="album">
+        <h3>Album 3</h3>
+        <div class="album-photos">
+
+          <img src="16.jpg" alt="1">
+    <img src="15.jpg" alt="">
+     <img src="17.jpg" alt="">
+    <img src="18.jpg" alt="">
+     <img src="19.jpg" alt="">
+    
+        </div>
+      </div>
+        <button onclick="goBack()" class="back-button">← Back to Home</button>
+    </div>
+  </div>
+
+
+  <script>
+    function showAlbums() {
+      document.getElementById('main-gallery').style.display = 'none';
+      document.getElementById('albums').style.display = 'block';
+    }
+
+    function goBack() {
+      document.getElementById('albums').style.display = 'none';
+      document.getElementById('main-gallery').style.display = 'grid';
+    }
+  </script>
+
+</body>
+</html>
